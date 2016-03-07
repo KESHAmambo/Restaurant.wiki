@@ -1,1 +1,1 @@
-some text
+For the functioning of the application all actor's devices must be connected over the network. Administrator's computer is a save and synchronization data center (further, a "_center_"), it's interface gives all statistics about restaurant work. A customer has an opportunity to make orders through his interface. All orders are sent to the center, that distributes them between free cooks or adds to a queue. When an order is ready, a cook notifies the center, that, in turn, notifies a necessary waiter. Also, a customer has online chat with his waiter.
