@@ -1,2 +1,2 @@
 Our application is intended to automation of a restaurant. The logic assumes that there are following actors in the restaurant: customers, waiters, cooks and administrator. Each of them is provided by own interface through computer device.
-You can learn little more about the logic of the application on the link ... 
+You can learn little more about the logic of the application on the [link](https://github.com/KESHAmambo/Restaurant/wiki/Brief-description-of-the-application-logic)
